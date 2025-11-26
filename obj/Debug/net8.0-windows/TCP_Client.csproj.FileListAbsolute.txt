@@ -1,0 +1,17 @@
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.Form1.resources
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.csproj.GenerateResource.cache
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.GeneratedMSBuildEditorConfig.editorconfig
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.AssemblyInfoInputs.cache
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.AssemblyInfo.cs
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.csproj.CoreCompileInputs.cache
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.sourcelink.json
+D:\Practice\TCP_Project_copy\TCP_Client\bin\Debug\net8.0-windows\TCP_Client.exe
+D:\Practice\TCP_Project_copy\TCP_Client\bin\Debug\net8.0-windows\TCP_Client.deps.json
+D:\Practice\TCP_Project_copy\TCP_Client\bin\Debug\net8.0-windows\TCP_Client.runtimeconfig.json
+D:\Practice\TCP_Project_copy\TCP_Client\bin\Debug\net8.0-windows\TCP_Client.dll
+D:\Practice\TCP_Project_copy\TCP_Client\bin\Debug\net8.0-windows\TCP_Client.pdb
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.dll
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\refint\TCP_Client.dll
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.pdb
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\TCP_Client.genruntimeconfig.cache
+D:\Practice\TCP_Project_copy\TCP_Client\obj\Debug\net8.0-windows\ref\TCP_Client.dll
